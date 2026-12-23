@@ -1,4 +1,4 @@
-# 日程管理 Chat
+# 日程管理 Chat (AI 生成)
 
 Python + Flask 前后端项目，通过 DeepSeek 理解自然语言，调用 Python 日程工具，数据保存到真正的 Excel 97-2003 `.xls` 文件中。
 
