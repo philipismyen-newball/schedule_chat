@@ -1,5 +1,5 @@
 {
-  "deepseek_api_key": "sk-86c050b35efd4e47bd6c1f762f129c62",
+  "deepseek_api_key": "sk-86c050b35efd4e47bd6c1f762f129c",
   "deepseek_base_url": "https://api.deepseek.com",
   "deepseek_model": "deepseek-flash",
   "timezone": "Asia/Shanghai",
